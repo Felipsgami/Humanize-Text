@@ -1,0 +1,41 @@
+# LÉXICO DE MULETILLAS DE IA EN ESPAÑOL (España y América Latina) · leído por scan.py
+# Reglas comentadas y ejemplos: ../references/blacklist-es.md ("item N" remite a esa lista).
+#
+# FORMATO: tier ::: id ::: applies ::: regex ::: nota   (igual que lexicon_en.tsv)
+#
+# FUENTES DE LAS REGLAS: la guía de Wikipedia en inglés adaptada al español (la Wikipedia en español no tiene
+# guía propia) y la regla editorial.
+# CALIBRACIÓN: contada el 29/nov/2026 en 2,5 M de palabras de diálogo humano (OpenSubtitles 2018, OPUS; muestra
+# aleatoria del inicio del archivo; muchos subtítulos son traducción humana, y el subtítulo condensa el habla).
+# Primer orden (ítems 1 a 17) = regla editorial, "strong" aunque la gente lo diga. Segundo orden = "strong" solo
+# por debajo de 5 apariciones por millón de palabras habladas y solo donde pt y en también lo son; las de registro
+# escrito (cópula evitada, conectores, folleto) nunca suben por frecuencia. Recalibrar con su propio corpus:
+#   python scan.py --validate-lexicon <carpeta de transcripciones> --lang es
+
+# ── PRIMER ORDEN (ítems 1 a 17) ───────────────────────────────────────────────────────────────
+strong ::: marco-de-epoca ::: all ::: (?:en un mundo (?:donde|en el que|cada vez más)|en la era (?:digital|de la información|actual)|desde tiempos inmemoriales|a lo largo de la historia,|en el panorama actual|vivimos en una época) ::: item 1
+strong ::: verbo-de-inmersion ::: all ::: (?:vamos a (?:explorar|sumergirnos|adentrarnos|desentrañar)|sumerjámonos|adentrémonos|embárcate en|prepárate para descubrir) ::: item 2
+strong ::: muletilla-de-funcionario ::: all ::: (?:es importante (?:destacar|señalar|mencionar|tener en cuenta)|cabe (?:destacar|señalar|mencionar)|vale la pena (?:destacar|mencionar|señalar)|huelga decir) ::: item 9; la salvedad que aporta un dato se queda
+strong ::: autoridad-anonima ::: all ::: (?:(?:los |diversos |numerosos )?estudios (?:muestran|demuestran|indican|sugieren)|las investigaciones (?:muestran|indican|sugieren)|los expertos (?:coinciden|afirman|señalan)|según la ciencia|la ciencia (?:dice|demuestra)) ::: item 13; pide la fuente
+strong ::: gerundio-de-cierre ::: all ::: (?:transformando (?:la forma|el modo) (?:en que|de)|redefiniendo (?:el|la) |abriendo (?:nuevas )?(?:posibilidades|puertas|caminos)|allanando el camino|moldeando el futuro) ::: item 15
+strong ::: recapitulacion ::: all ::: (?:en conclusión,|en resumen,|como hemos visto(?!\s*,?\s*en (?:el |la )?(?:cap[íi]tulo|secci[óo]n|parte|figura|tabla)\b)|para concluir|en definitiva,) ::: item 16
+strong ::: cta-social ::: all ::: (?:déjame (?:tu|un) comentario|déjalo en los comentarios|suscríbete|comparte (?:esto )?con quien|activa la campanita|dale like) ::: item 17
+strong ::: empatia-fabricada ::: all ::: (?:no estás sol[oa]|está bien sentir|respira hondo) ::: item 12
+strong ::: no-es-x-es-y ::: all ::: (?:no (?:es|fue|son|se trata de) (?:solo |solamente |simplemente |meramente )?[^.;:!?]{2,60}[,;] (?:es|fue|son|sino)|no (?:es|son) [^.;:!?]{2,50}\. (?:es|son) |más que [^.;:!?]{2,50}, (?:es|son)|no solo [^.;:!?]{2,60}, sino (?:también )?) ::: item 5; si la creencia negada tiene dueño en la frase, baja a watch
+
+# ── SEGUNDO ORDEN (ítems 18 a 28): strong < 5/M ───────────────────────────────────────
+strong ::: chatbot ::: all ::: (?:¡?excelente pregunta|espero que (?:esto )?(?:te )?(?:ayude|sea útil)|¿quieres que (?:profundice|amplíe|desarrolle)|no dudes en preguntar|¡claro! aquí) ::: item 27
+strong ::: limite-de-conocimiento ::: all ::: (?:hasta (?:la fecha de )?mi (?:última actualización|fecha de corte)|aunque los detalles (?:específicos )?son limitados|no está ampliamente documentad[oa]|como modelo de lenguaje) ::: item 27
+strong ::: proverbio-profundo ::: all ::: (?:en el (?:corazón|centro|núcleo) de (?:la cuestión|todo|todo esto|este (?:debate|asunto)|esta (?:historia|cuestión))|la verdadera (?:cuestión|pregunta) es|lo que (?:realmente|de verdad) importa|al final del día) ::: item 19
+strong ::: andamio ::: no-technical ::: (?:esto es lo que (?:necesitas|debes) saber|y aquí está el (?:punto|truco|detalle)|vamos al grano|¿la respuesta corta\?) ::: item 20
+strong ::: pregunta-escenificada ::: no-technical ::: (?:^|[.!?]\s+)¿?(?:la verdad|el resultado|el truco|la trampa|la respuesta)\? ::: item 20
+weak ::: cierre-de-una-linea ::: no-technical ::: \b(?:piénsalo|reflexiona sobre (?:ello|esto)|léelo otra vez|y eso lo cambia todo)\b ::: item 18
+strong ::: significancia-inflada ::: all ::: (?:momento (?:crucial|decisivo|histórico)|legado (?:duradero|imborrable|perdurable)|punto de inflexión|huella imborrable|sigue prosperando|desafíos y perspectivas|el futuro (?:se presenta|parece) prometedor) ::: item 25
+strong ::: gerundio-interpretativo ::: all ::: ,\s*(?:simbolizando|reflejando|evocando|encarnando|plasmando|subrayando|destacando|evidenciando)\b ::: item 24; afirma sentido sin fuente
+weak ::: copula-evitada ::: no-technical ::: \b(?:sirve(?:n)? como|constituye(?:n)? (?:un|una|el|la)|se erige(?:n)? como|representa(?:n)? (?:un|una|el|la))\b ::: item 26; "funciona como" nunca entra aquí
+weak ::: adjetivo-de-folleto ::: all ::: \b(?:fascinante|increíble|revolucionari[oa]|robust[oa]s?|transformador[a]?|vibrante|innovador[a]?|impresionante|apasionante|crucial)\b ::: item 10
+weak ::: sustantivo-de-folleto ::: all ::: \b(?:viaje|ecosistema|paradigma|universo de|esencia de|pilar(?:es)?|catalizador|panorama|tapiz|sinfonía de)\b ::: item 10; término técnico se queda
+weak ::: conector-de-redaccion ::: no-technical ::: \b(?:además|asimismo|por otro lado|por consiguiente|en este sentido|de este modo|cabe añadir), ::: item 3
+weak ::: conexion-vaga ::: all ::: \b(?:vinculad[oa]s? (?:a|con)|ligad[oa]s? a|asociad[oa]s? (?:a|con)|la relación entre|en diálogo con|resuena con)\b ::: item 23
+weak ::: hombre-de-paja ::: all ::: \b(?:mucha gente (?:cree|piensa|dice)|muchos (?:piensan|creen|dicen)|hay quien (?:diga|piense|crea)|se suele (?:pensar|creer|decir))\b ::: item 21
+weak ::: salvedad-correctiva ::: all ::: \bdebe(?:n)? (?:entenderse|tratarse|leerse|verse) como [^.!?]{1,80}?\by no como\b|\b(?:la|las) (?:información|evidencia|fuentes) disponible(?:s)? no (?:permite|establece|confirma)n?\b|\bno debe confundirse con\b ::: patrón de 2026; la salvedad que aporta un dato se queda

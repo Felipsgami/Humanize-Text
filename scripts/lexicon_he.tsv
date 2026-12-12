@@ -1,0 +1,33 @@
+# HEBREW AI-SLOP LEXICON · read by scan.py · subtitle-counted
+# Sources: he.wikipedia "ויקיפדיה:סימנים לכתיבה מבוססת בינה מלאכותית" (draft, read 2026-12-05), the English guide,
+# and the 28-item list in ../references/blacklist-en.md ("item N"). Notes: ../references/languages-provisional.md
+# FORMAT: tier ::: id ::: applies ::: regex ::: note   (same as lexicon_en.tsv). Prefixes (ו ה ב ל ש מ כ) attach to
+# words, so most rules do not start with \b.
+# STATUS: counted 2026-12-06 in 2.5 M words of film and TV subtitles (OpenSubtitles 2018 via OPUS; per-rule
+# figures in ../assets/calibration.json). Second-order rules are strong only where they stay under 5 per million
+# in that dialogue; the rest stay weak. Subtitles are speech, not prose: a native editor's read is still the
+# missing check (see ../references/languages-provisional.md).
+# Hebrew specifics: the guide notes the em dash is not customary in Hebrew; "לא רק… אלא גם" is ordinary syntax.
+
+# ── FIRST ORDER (editorial) ─────────────────────────────────────────────────────────────────────
+strong ::: era-frame ::: all ::: (?:בעולם של (?:היום|ימינו)|בעידן (?:הדיגיטלי|המידע|הבינה המלאכותית|הרשתות החברתיות)|מאז ומעולם|לאורך ההיסטוריה(?: האנושית)?,|בעולם המשתנה (?:במהירות|ללא הרף)) ::: item 1
+strong ::: immersion-verb ::: all ::: (?:בואו (?:נצלול|נחקור|נגלה)|נצלול (?:לעומק|אל)|יוצאים למסע) ::: item 2
+strong ::: clerk-hedging ::: no-technical ::: (?:חשוב (?:לציין|להדגיש|לזכור|לשים לב)|ראוי (?:לציין|להדגיש)|כדאי לציין) ::: item 9
+strong ::: anonymous-authority ::: all ::: (?:מחקרים (?:מראים|מוכיחים|מצביעים)|מומחים (?:טוענים|מסכימים|מציינים)|דוחות תעשייה מצביעים|לדברי מומחים) ::: item 13; he guide "דוחות תעשייה מצביעים על כך ש"
+strong ::: recap ::: all ::: (?:לסיכום,|בסיכומו של דבר|כפי שראינו,) ::: item 16; he guide
+strong ::: social-cta ::: all ::: (?:עשו לייק|הירשמו לערוץ|שתפו (?:עם|את) (?:חבר|כל)|כתבו בתגובות|הפעילו את הפעמון) ::: item 17
+strong ::: fabricated-empathy ::: all ::: (?:אתם לא לבד) ::: item 12
+strong ::: not-x-but-y ::: all ::: (?:(?:זה|זו|הוא|היא) לא (?:רק|סתם) [^.;:!?]{2,50}[,—–]\s*(?:זה|זו)\s(?!גם\b)|לא סתם [^.;:!?]{2,50},?\s*אלא\s) ::: item 5
+strong ::: knowledge-disclaimer ::: all ::: (?:כמודל (?:שפה|בינה מלאכותית)|בתור מודל שפה|נכון לעדכון האחרון (?:שלי|של הידע)|עד לעדכון (?:הידע )?האחרון שלי|(?:איני|אינני) יכול(?:ה)? לספק ייעוץ (?:רפואי|משפטי|פיננסי)|במקורות (?:שסופקו|הזמינים)|למרות שהפרטים הספציפיים (?:מוגבלים|דלים)) ::: item 27
+
+# ── SECOND ORDER (counted in subtitles) ───────────────────────────────────────────────────────────
+weak ::: about-the-document ::: no-technical ::: (?:במאמר (?:זה|הזה) (?:נבחן|נסקור|נעסוק|נדון)) ::: item 28
+strong ::: chatbot ::: all ::: (?:מקווה (?:שזה|שהמידע) (?:עוזר|עזר|יעזור)|שאלה מצוינת|בשמחה! הנה|(?:אתה צודק|את צודקת) לחלוטין|האם תרצה ש) ::: item 27
+weak ::: inflated-significance ::: all ::: (?:(?:ממלא|ממלאת|ממלאים|מילא|מילאה) תפקיד (?:מרכזי|מכריע|חיוני)|מהווה עדות|חותם בל יימחה|מורשת (?:מתמשכת|נצחית)|נקודת מפנה|מדגיש(?:ה|ים)? את החשיבות|למרות האתגרים|עתיד מבטיח|נוכחות פעילה ברשתות החברתיות) ::: item 25; he guide "מדגיש את החשיבות"
+strong ::: copula-avoidance ::: no-technical ::: (?:משמש(?:ת|ים)? כ(?:מרכז|גשר|סמל|אבן)|מהווה (?:מרכז|גשר|סמל|אבן)) ::: item 26
+strong ::: interpretive-clause ::: no-technical ::: ,\s*(?:המסמל|המשקף|המדגיש|המעיד|מסמל|משקף) ::: item 24
+weak ::: brochure-word ::: all ::: (?:מרתק|מהפכני|תוסס|שטיח של|פסיפס של|מסע מרתק) ::: item 10
+weak ::: essay-connector ::: no-technical ::: (?:^|[.!?]\s+)(?:בנוסף|יתרה מזאת|מעבר לכך|לפיכך|עם זאת|מצד שני), ::: item 3
+weak ::: not-only ::: all ::: לא רק [^.;:!?]{2,50}\s*אלא גם ::: item 5; ordinary syntax, counts only in clusters
+weak ::: corrective-framing ::: all ::: (?:אין לבלבל (?:בין|עם)|יש להתייחס (?:לזה|לכך|לזאת) כ[^.!?]{1,80}?ולא כ) ::: item 9
+weak ::: as-of-date ::: all ::: נכון לתאריך ::: item 27; he guide: a date stamp in place of a fact

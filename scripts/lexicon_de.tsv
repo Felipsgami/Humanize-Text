@@ -1,0 +1,44 @@
+# LEXIKON DER KI-FLOSKELN AUF DEUTSCH (Deutschland und Schweiz) · gelesen von scan.py
+# Kommentierte Regeln und Beispiele: ../references/blacklist-de.md („item N" verweist auf diese Liste).
+#
+# FORMAT: tier ::: id ::: applies ::: regex ::: Notiz   (wie lexicon_en.tsv)
+#
+# QUELLEN DER REGELN: die Seite der deutschsprachigen Wikipedia „Anzeichen für KI-generierte Inhalte“ (Werbesprache,
+# redaktionelle Kommentare, bestimmte Konjunktionen, Fazit, negative Parallelismen, Trikolon, oberflächliche Analysen
+# mit Partizip I, vage Autoritäten, falsche Erweiterung, Formulierungsreste aus dem Dialog mit dem Bot), die englische
+# Seite und die redaktionelle Regel.
+# KALIBRIERUNG: gezählt am 29.11.2026 an 2,5 Mio. Wörtern menschlichen Dialogs (OpenSubtitles 2018, OPUS; Zufallsstichprobe
+# vom Anfang der Datei; viele Untertitel sind menschliche Übersetzungen, und Untertitel verdichten das Gesprochene).
+# Erste Ordnung (Punkte 1 bis 17) = redaktionelle Regel, "strong", auch wenn Menschen es sagen. Zweite Ordnung = "strong"
+# nur unter 5 Vorkommen pro Million gesprochener Wörter und nur dort, wo pt und en es auch sind; Regeln des
+# Schriftregisters (vermiedene Kopula, Konjunktionen, Prospekt) steigen nie durch Häufigkeit. Neu kalibrieren:
+#   python scan.py --validate-lexicon <Ordner mit Transkripten> --lang de
+
+# ── ERSTE ORDNUNG (Items 1 bis 17) ────────────────────────────────────────────────────────────
+strong ::: epochenrahmen ::: all ::: (?:in einer (?:Welt|Zeit), in der|im (?:digitalen )?Zeitalter (?:der|des)|seit Anbeginn der Zeit|im Laufe der Geschichte,|in der heutigen schnelllebigen) ::: item 1
+strong ::: eintauch-verb ::: all ::: (?:tauchen wir ein|lass(?:en Sie)? uns (?:eintauchen|erkunden)|begeben wir uns auf|machen wir uns auf die Reise) ::: item 2
+strong ::: redaktioneller-kommentar ::: all ::: (?:es ist (?:wichtig|bemerkenswert),? (?:zu (?:bemerken|beachten|bedenken|betonen)|hervorzuheben|festzuhalten)|es ist erwähnenswert|es sei darauf hingewiesen|keine Diskussion wäre vollständig ohne|nicht zu vergessen ist) ::: item 9; Wikipedia: „Redaktionelle Kommentare"
+strong ::: vage-autoritaet ::: all ::: (?:Studien (?:zeigen|belegen|deuten darauf hin)|Experten (?:sind sich einig|warnen|betonen)|Branchenberichte|Beobachter haben|laut der Wissenschaft|die Forschung zeigt) ::: item 13; Wikipedia: „Vage Autoritäten"
+strong ::: schluss-gerundium ::: all ::: (?:und (?:damit|so) (?:die Art und Weise|unsere Sicht) (?:verändert|neu definiert)|den Weg ebnen für|neue Möglichkeiten eröffnen|die Zukunft (?:prägen|gestalten)) ::: item 15
+strong ::: zusammenfassung ::: all ::: (?:zusammenfassend lässt sich sagen|abschließend lässt sich|wie wir gesehen haben|^##+\s*Fazit\b) ::: item 16; Wikipedia: Abschnitt „Fazit"
+strong ::: social-cta ::: all ::: (?:lass(?:t)? (?:mir )?einen Kommentar da|abonnier(?:e|t) den Kanal|teile(?:t)? (?:das|dieses Video) mit|aktivier(?:e|t) die Glocke) ::: item 17
+strong ::: falsche-empathie ::: all ::: (?:du bist nicht allein|es ist (?:völlig )?in Ordnung, (?:sich|zu)|atme tief durch) ::: item 12
+strong ::: nicht-nur-sondern ::: all ::: (?:es geht nicht (?:nur|bloß) um [^.;:!?]{2,60}, sondern|nicht (?:nur|bloß) [^.;:!?]{2,60}, sondern (?:auch)?|das ist nicht [^.;:!?]{2,50}, das ist) ::: item 5; Wikipedia: „Negative Parallelismen"; mit benanntem Urheber der Meinung wird es watch
+
+# ── ZWEITE ORDNUNG (Items 18 bis 28): strong < 5/M ────────────────────────────────
+strong ::: chatbot ::: all ::: (?:ich hoffe, das hilft|möchten Sie, dass ich|gibt es noch etwas, (?:das|bei dem) ich|lassen Sie (?:es )?mich wissen|hier ist ein[e]? (?:detaillierte|ausführliche)) ::: item 27; Wikipedia: „Kollaborative Kommunikation"
+strong ::: brief-formel ::: all ::: (?:Betreff:|ich hoffe, diese Nachricht erreicht Sie|vielen Dank für Ihre (?:Zeit|Überlegung)) ::: item 27; Wikipedia: „Briefartiges Schreiben"
+strong ::: wissensgrenze ::: all ::: (?:bis zu meinem letzten (?:Update|Wissensstand)|Stand meines letzten Wissensupdates|obwohl spezifische Details (?:begrenzt|rar) sind|nicht allgemein (?:verfügbar|dokumentiert)|basierend auf (?:den )?verfügbaren Informationen) ::: item 27; Wikipedia: „Hinweise auf Wissenslücken"
+strong ::: tiefes-sprichwort ::: all ::: (?:im Kern (?:geht es|ist)|die eigentliche Frage ist|worauf es wirklich ankommt|am Ende des Tages) ::: item 19
+strong ::: geruest ::: no-technical ::: (?:das (?:musst|müssen) (?:du|Sie) wissen|und genau hier|kommen wir zum Punkt|die kurze Antwort\?) ::: item 20
+strong ::: inszenierte-frage ::: no-technical ::: (?:^|[.!?]\s+)(?:die Wahrheit|das Ergebnis|der Haken|die Antwort)\? ::: item 20
+strong ::: einzeiler-schluss ::: no-technical ::: \b(?:denk mal darüber nach|lies das noch einmal|und das ändert alles)\b ::: item 18
+strong ::: aufgeblasene-bedeutung ::: all ::: (?:(?:entscheidender|bedeutender) Wendepunkt|bleibendes Vermächtnis|unauslöschliche Spuren|trotz (?:seiner|ihrer|dieser) Erfolge|steht vor (?:mehreren|zahlreichen) Herausforderungen|Zukunftsaussichten) ::: item 25; Wikipedia: „Schlussfolgerungen"
+strong ::: partizip-analyse ::: all ::: ,\s*(?:hervorhebend|betonend|widerspiegelnd|gewährleistend|unterstreichend|verdeutlichend)\b ::: item 24; Wikipedia: „Oberflächliche Analysen"
+weak ::: werbesprache ::: all ::: \b(?:reiches kulturelles Erbe|reiche Geschichte|atemberaubend|unbedingt (?:besuchen|sehen)|beeindruckende natürliche Schönheit|reicher kultureller Teppich|eingebettet in|im Herzen von)\b ::: item 10; Wikipedia: „Werbesprache"
+weak ::: prospekt-adjektiv ::: all ::: \b(?:faszinierend|revolutionär|robust|transformativ|bahnbrechend|innovativ|beeindruckend|nahtlos|vielschichtig|entscheidend)\b ::: item 10
+weak ::: bestimmte-konjunktion ::: no-technical ::: \b(?:darüber hinaus|zusätzlich|außerdem|ferner|andererseits|zudem), ::: item 3; Wikipedia: „Bestimmte Konjunktionen"
+weak ::: vage-verbindung ::: all ::: \b(?:verbunden mit|verknüpft mit|in Verbindung mit|die Beziehung zwischen|im Dialog mit|resoniert mit)\b ::: item 23
+weak ::: falsche-erweiterung ::: all ::: \bvon [A-ZÄÖÜ][\wäöüß-]+ (?:über [A-ZÄÖÜ][\wäöüß-]+ )?bis (?:hin )?zu[rm]? [A-ZÄÖÜ][\wäöüß-]+ ::: item 22; Wikipedia: „Falsche Erweiterung"; räumlich oder zeitlich wörtlich gemeint ist erlaubt
+weak ::: kopula-vermieden ::: no-technical ::: \b(?:dient als|stellt (?:einen|eine|ein) [\wäöüß-]+ dar|fungiert als)\b ::: item 26; „funktioniert wie" bleibt (Status)
+weak ::: korrektiver-vorbehalt ::: all ::: \bsollte (?:eher )?als [^.!?]{1,80}? (?:verstanden|betrachtet|gelesen) werden(?:, nicht als| statt als)\b|\bdie verfügbaren (?:Informationen|Quellen|Daten) (?:belegen|erlauben) (?:keine|nicht)\b|\bist nicht zu verwechseln mit\b ::: Muster von 2026; ein Vorbehalt, der eine Tatsache bringt, bleibt

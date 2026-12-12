@@ -1,0 +1,29 @@
+# THAI AI-SLOP LEXICON · read by scan.py · subtitle-counted
+# Sources: th.wikipedia "วิกิพีเดีย:สัญญาณของการเขียนด้วยปัญญาประดิษฐ์" (largely translated from English, read
+# 2026-12-05), the English guide, and the 28-item list in ../references/blacklist-en.md ("item N").
+# Notes: ../references/languages-provisional.md
+# FORMAT: tier ::: id ::: applies ::: regex ::: note   (same as lexicon_en.tsv). No \b: Thai has no word spaces.
+# STATUS: counted 2026-12-06 in 2.5 M words of film and TV subtitles (OpenSubtitles 2018 via OPUS; per-rule
+# figures in ../assets/calibration.json). Second-order rules are strong only where they stay under 5 per million
+# in that dialogue; the rest stay weak. Subtitles are speech, not prose: a native editor's read is still the
+# missing check (see ../references/languages-provisional.md). Rhythm checks are off for Thai: sentence
+# boundaries cannot be read from punctuation.
+
+# ── FIRST ORDER (editorial) ─────────────────────────────────────────────────────────────────────
+strong ::: era-frame ::: all ::: (?:ในโลกปัจจุบัน(?:ที่|ซึ่ง)|ในยุค(?:ดิจิทัล|ดิจิตอล|ข้อมูลข่าวสาร|ปัญญาประดิษฐ์)|ตั้งแต่อดีตกาล|ตลอดประวัติศาสตร์ของมนุษยชาติ|ในโลกที่เปลี่ยนแปลง(?:อย่างรวดเร็ว|อยู่ตลอดเวลา)) ::: item 1
+strong ::: immersion-verb ::: all ::: (?:มาเจาะลึก|เรามาสำรวจ|ออกเดินทางสู่|มาดำดิ่ง) ::: item 2
+strong ::: clerk-hedging ::: no-technical ::: (?:สิ่งสำคัญที่ควร(?:ทราบ|ตระหนัก|จดจำ)|เป็นที่น่าสังเกตว่า|ควรค่าแก่การกล่าวถึง) ::: item 9
+strong ::: anonymous-authority ::: all ::: (?:งานวิจัย(?:แสดงให้เห็น|ชี้ให้เห็น)|ผู้เชี่ยวชาญ(?:ต่าง)?(?:เห็นพ้อง|ชี้ว่า)|รายงานของอุตสาหกรรม) ::: item 13
+strong ::: recap ::: all ::: (?:โดยสรุปแล้ว|กล่าวโดยสรุป|ดังที่เราได้เห็น) ::: item 16
+strong ::: social-cta ::: all ::: (?:กดไลก์|กดไลค์|กดติดตาม|กดกระดิ่ง|แชร์ให้เพื่อน) ::: item 17
+strong ::: fabricated-empathy ::: all ::: (?:คุณไม่ได้อยู่คนเดียวในเรื่องนี้|คุณไม่ได้โดดเดี่ยว) ::: item 12
+strong ::: not-x-but-y ::: all ::: ไม่ใช่แค่\S{1,40}\s*(?:แต่(?:ยัง)?เป็น|หากแต่) ::: item 5
+strong ::: knowledge-disclaimer ::: all ::: (?:ในฐานะ(?:โมเดลภาษา|ปัญญาประดิษฐ์|AI)|ณ การอัปเดต(?:ข้อมูล)?ครั้งล่าสุดของ(?:ฉัน|ผม)|ไม่สามารถให้คำแนะนำทาง(?:การแพทย์|กฎหมาย|การเงิน)|ในแหล่งข้อมูลที่(?:ให้มา|มีอยู่)) ::: item 27
+
+# ── SECOND ORDER (counted in subtitles) ───────────────────────────────────────────────────────────
+weak ::: chatbot ::: all ::: (?:หวังว่า(?:ข้อมูลนี้|สิ่งนี้)?จะเป็นประโยชน์|คำถามที่ดีมาก|คุณพูดถูก(?:ต้อง)?(?:แล้ว|อย่างยิ่ง)|หากมีคำถามเพิ่มเติม) ::: item 27
+weak ::: inflated-significance ::: all ::: (?:มีบทบาท(?:สำคัญ|ที่สำคัญ)|ทำหน้าที่เป็น|ยืนหยัดเป็น|เป็นเครื่อง(?:พิสูจน์|เตือนใจ)|มรดกที่ยั่งยืน|จุดเปลี่ยนสำคัญ|ตอกย้ำ(?:ถึง)?ความสำคัญ|มีส่วนช่วยใน|แม้จะเผชิญกับความท้าทาย|แนวโน้มในอนาคต) ::: item 25; th guide "ยืนหยัด/ทำหน้าที่เป็น", "เป็นเครื่องพิสูจน์/เครื่องเตือนใจ", "ตอกย้ำ"
+weak ::: brochure-word ::: all ::: (?:น่าทึ่ง|ล้ำสมัย|ปฏิวัติวงการ|มีชีวิตชีวา|พรมผืน|การเดินทางสู่โลก) ::: item 10
+weak ::: essay-connector ::: no-technical ::: (?:นอกจากนี้|ยิ่งไปกว่านั้น|ในขณะเดียวกัน|ท้ายที่สุด) ::: item 3
+weak ::: not-only ::: all ::: ไม่เพียงแต่\S{1,40}\s*(?:แต่ยัง|ยัง) ::: item 5; ordinary syntax, counts only in clusters
+weak ::: corrective-framing ::: all ::: (?:ควร(?:มอง|พิจารณา|ถือ)ว่าเป็น\S{1,60}\s*มากกว่า|ไม่ควรสับสนกับ) ::: item 9

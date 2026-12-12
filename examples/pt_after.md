@@ -1,0 +1,3 @@
+"Molécula do prazer" é o apelido popular da dopamina, e o laboratório discorda dele. Em 1997, Wolfram Schultz, Peter Dayan e Read Montague mostraram na *Science* que os neurônios de dopamina de macacos param de disparar para uma recompensa que o animal aprendeu a esperar, disparam para a que chega sem aviso e caem quando a esperada não vem. O sinal acompanha a surpresa, não o gosto.
+
+Kent Berridge e Terry Robinson foram além em 1998, ao revisar ratos com a dopamina quase toda destruída. Eles pararam de comer sozinhos, mas ainda faziam a expressão facial de gostar quando o açúcar era posto na boca. Querer e gostar se separaram. Se a notificação do celular passa pelo mesmo circuito é outra afirmação, e nenhum dos dois estudos a mede.

@@ -1,0 +1,36 @@
+# SERBIAN AI-SLOP LEXICON (Latin and Cyrillic; ekavian and ijekavian) · read by scan.py · subtitle-counted
+# Sources: sr.wikipedia "Википедија:Како препознати текст вештачке интелигенције" (read 2026-12-05), the English
+# guide, and the 28-item list in ../references/blacklist-en.md ("item N"). Notes: ../references/languages-provisional.md
+# FORMAT: tier ::: id ::: applies ::: regex ::: note   (same as lexicon_en.tsv)
+# WRITE RULES IN LATIN: scan.py compiles each one again in Cyrillic (lj→љ, nj→њ, dž→џ, č→ч, ć→ћ, đ→ђ, š→ш, ž→ж).
+# STATUS: counted 2026-12-06 in 2.5 M words of film and TV subtitles (OpenSubtitles 2018 via OPUS; per-rule
+# figures in ../assets/calibration.json). Second-order rules are strong only where they stay under 5 per million
+# in that dialogue; the rest stay weak. Subtitles are speech, not prose: a native editor's read is still the
+# missing check (see ../references/languages-provisional.md).
+# Serbian specifics: the dash is grammar, as in Russian, so density is not measured; „…” are the house quotes;
+# "ne samo…, već i" is ordinary syntax.
+
+# ── FIRST ORDER (editorial) ─────────────────────────────────────────────────────────────────────
+strong ::: era-frame ::: all ::: (?:u (?:današnjem|savremenom) (?:svetu|svijetu|društvu),? (?:gde|gdje|u kojem)|u (?:digitalnom|informatičkom) dobu|u eri (?:digitalnih|veštačke|vještačke|društvenih)|od pamtiveka|od pamtivijeka|kroz (?:celu |cijelu )?istoriju čovečanstva|kroz (?:celu |cijelu )?historiju čovječanstva|u svetu koji se (?:stalno|neprestano) menja) ::: item 1
+strong ::: immersion-verb ::: all ::: (?:hajde da (?:zaronimo|istražimo)|zaronimo u|krenimo na putovanje) ::: item 2
+strong ::: clerk-hedging ::: no-technical ::: (?:važno je (?:napomenuti|istaći|naglasiti|zapamtiti)|vredi (?:napomenuti|istaći)|vrijedi (?:napomenuti|istaći)|valja (?:napomenuti|istaći)) ::: item 9
+strong ::: anonymous-authority ::: all ::: (?:istraživanja (?:pokazuju|ukazuju|dokazuju)|stručnjaci (?:se slažu|tvrde|ističu)|naučnici (?:tvrde|su otkrili)|izveštaji iz industrije|izvještaji iz industrije) ::: item 13; sr guide "Извештаји из индустрије"
+strong ::: closing-gerund ::: all ::: (?:otvarajući (?:nove )?(?:mogućnosti|horizonte|vrata)|oblikujući budućnost|utirući put) ::: item 15
+strong ::: recap ::: all ::: (?:u zaključku,|zaključno,|kao što smo videli,|kao što smo vidjeli,) ::: item 16; sr guide "У закључку"
+strong ::: social-cta ::: all ::: (?:lajkujte|zapratite (?:kanal|nas)|pretplatite se na|podelite (?:ovaj|sa prijateljima)|podijelite (?:ovaj|sa prijateljima)|napišite u komentarima) ::: item 17
+strong ::: fabricated-empathy ::: all ::: (?:niste sami u tome|niste sami\.) ::: item 12
+strong ::: not-x-but-y ::: all ::: (?:(?:to|ovo|on|ona) nije (?:samo|tek|puko) [^.;:!?]{2,50}[,—–]\s*(?:to je|već)\s(?!i\s)|nije [^.;:!?]{2,50},\s*već\s(?!i\s)) ::: item 5; sr guide "Није X, већ Y"
+strong ::: knowledge-disclaimer ::: all ::: (?:kao jezički model|kao veštačka inteligencija,|kao vještačka inteligencija,|prema mom (?:poslednjem|posljednjem) ažuriranju|do mog (?:poslednjeg|posljednjeg) ažuriranja|ne mogu (?:da )?(?:pružim|dam) (?:medicinski|pravni|finansijski) savet|u (?:dostupnim|priloženim) izvorima|iako su konkretni detalji ograničeni) ::: item 27; sr guide
+
+# ── SECOND ORDER (counted in subtitles) ───────────────────────────────────────────────────────────
+weak ::: about-the-document ::: no-technical ::: u ovom (?:članku|tekstu) (?:ćemo|razmotrićemo|istražićemo) ::: item 28
+weak ::: recap-short ::: all ::: (?:^|[.!?]\s+)(?:ukratko|sve u svemu), ::: item 16; sr guide "Укратко"; both common in speech (5.2 per million in subtitles)
+strong ::: chatbot ::: all ::: (?:nadam se da (?:će )?(?:vam )?(?:ovo|je ovo) (?:pomoći|pomaže|bilo korisno)|odlično pitanje|potpuno ste u pravu|da li želite da (?:napišem|pripremim)) ::: item 27
+weak ::: inflated-significance ::: all ::: (?:(?:igra|ima|imao|imala) (?:ključnu|presudnu|centralnu) ulogu|služi kao (?:podsetnik|podsjetnik|svedočanstvo|svjedočanstvo)|stoji kao|neizbrisiv\w* trag|trajno (?:nasleđe|naslijeđe)|prekretnic\w+|naglašava (?:njegov |njen |njihov )?značaj|uprkos (?:ovim|tim) izazovima|budući izgledi|aktivno prisustvo na društvenim mrežama) ::: item 25; sr guide "служи као", "стоји као", "Упркос овим изазовима"
+strong ::: copula-avoidance ::: no-technical ::: (?:služi kao (?:centar|most|simbol|kamen)|funkcioniše kao (?:centar|most)) ::: item 26
+strong ::: interpretive-clause ::: no-technical ::: ,\s*(?:simbolizujući|odražavajući|naglašavajući|ističući|doprinoseći|oličavajući)\b ::: item 24
+weak ::: brochure-word ::: all ::: \b(?:fascinantn\w+|neverovatn\w+|nevjerovatn\w+|revolucionarn\w+|inovativn\w+|živopisn\w+|ugnežđen\w*|ugniježđen\w*|tapiserij\w+) ::: item 10; sr guide "угнежђен", "живописан"
+weak ::: essay-connector ::: no-technical ::: (?:^|[.!?]\s+)(?:pored toga|osim toga|štaviše|s druge strane|dakle|na kraju), ::: item 3
+weak ::: not-only ::: all ::: \bne samo [^.;:!?]{2,50},?\s*već i\b ::: item 5; ordinary syntax, counts only in clusters
+weak ::: vague-connection ::: all ::: \b(?:usklađuje se sa|odjekuje sa|rezonuje sa) ::: item 23; sr guide "ускладити се", "одјекнути са"
+weak ::: corrective-framing ::: all ::: (?:treba (?:posmatrati|tretirati|shvatiti) kao [^.!?]{1,80}?,?\s*a ne kao|ne treba (?:ga |je |ih )?(?:mešati|miješati) sa) ::: item 9

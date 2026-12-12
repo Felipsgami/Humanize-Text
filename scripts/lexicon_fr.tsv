@@ -1,0 +1,43 @@
+# LEXIQUE DES TICS D'IA EN FRANÇAIS (France et Québec) · lu par scan.py
+# Règles commentées et exemples : ../references/blacklist-fr.md (« item N » renvoie à cette liste).
+#
+# FORMAT : tier ::: id ::: applies ::: regex ::: note   (comme lexicon_en.tsv)
+#
+# SOURCES DES RÈGLES : la page d'aide de Wikipédia en français « Identifier l'usage d'une IA générative » (structure,
+# gras, listes, tirets cadratins, titres en question, section « Conclusion » ou « Héritage », langue de bois), la page
+# anglaise adaptée au français, et la règle éditoriale.
+# CALIBRAGE : compté le 29/nov/2026 sur 2,5 M de mots de dialogue humain (OpenSubtitles 2018, OPUS ; échantillon
+# aléatoire du début du fichier ; beaucoup de sous-titres sont des traductions humaines, et le sous-titre condense la parole).
+# Premier ordre (items 1 à 17) = règle éditoriale, "strong" même si les gens le disent. Second ordre = "strong" seulement
+# sous 5 occurrences par million de mots parlés et seulement là où pt et en le sont aussi ; les règles de registre écrit
+# (copule évitée, connecteurs, brochure) ne montent jamais par la fréquence. Recalibrer sur votre corpus :
+#   python scan.py --validate-lexicon <dossier de transcriptions> --lang fr
+
+# ── PREMIER ORDRE (items 1 à 17) ──────────────────────────────────────────────────────────────
+strong ::: cadre-d-epoque ::: all ::: (?:dans un monde (?:où|en constante|de plus en plus)|à l'ère (?:du numérique|numérique|de l'information)|depuis la nuit des temps|tout au long de l'histoire,|dans le paysage actuel|nous vivons à une époque) ::: item 1
+strong ::: verbe-d-immersion ::: all ::: (?:plongeons (?:dans|au cœur)|explorons ensemble|embarquez (?:pour|dans)|partons à la découverte|nous allons (?:explorer|plonger|décortiquer)) ::: item 2
+strong ::: precaution-de-fonctionnaire ::: all ::: (?:il est important de (?:noter|souligner|préciser|rappeler)|il convient de (?:noter|souligner|préciser)|force est de constater|il va sans dire|notons que) ::: item 9; la réserve qui apporte un fait reste
+strong ::: autorite-anonyme ::: all ::: (?:(?:de nombreuses |plusieurs )?études (?:montrent|démontrent|indiquent|suggèrent)|les recherches (?:montrent|indiquent)|les experts (?:s'accordent|affirment|estiment)|selon la science|la science (?:montre|nous dit)) ::: item 13; demander la source
+strong ::: gerondif-de-cloture ::: all ::: (?:transformant (?:ainsi )?(?:la façon|notre manière)|redéfinissant (?:le|la|les) |ouvrant (?:la voie|de nouvelles (?:perspectives|possibilités))|façonnant l'avenir) ::: item 15
+strong ::: recapitulation ::: all ::: (?:en conclusion,|en résumé,|comme nous l'avons vu(?!\s*,?\s*(?:au|dans le|dans la|à la) (?:chapitre|section|partie|figure|tableau)\b)|pour conclure,|en somme,) ::: item 16
+strong ::: cta-social ::: all ::: (?:dites-(?:le )?moi en commentaire|abonnez-vous|partagez (?:cette vidéo|ceci) avec|activez la cloche|laissez un like) ::: item 17
+strong ::: empathie-fabriquee ::: all ::: (?:vous n'êtes pas seul|tu n'es pas seul|c'est normal de ressentir|prenez une grande inspiration) ::: item 12
+strong ::: ce-nest-pas-x ::: all ::: (?:ce n'est pas (?:seulement |simplement |juste )?[^.;:!?]{2,60}[,;] c'est|il ne s'agit pas (?:seulement |simplement )?de [^.;:!?]{2,60}[,;] (?:mais|il s'agit)|non seulement [^.;:!?]{2,60}, mais (?:aussi|également)|plus qu'un[e]? [^.;:!?]{2,50}, c'est) ::: item 5; si la croyance niée a un auteur dans la phrase, passe à watch
+
+# ── SECOND ORDRE (items 18 à 28) : strong < 5/M ──────────────────────────────────
+strong ::: chatbot ::: all ::: (?:excellente question|j'espère que (?:cela|ça) (?:vous |t')?aide|n'hésitez pas à (?:me )?demander|voulez-vous que (?:je )?(?:développe|approfondisse)|bien sûr ! voici) ::: item 27
+strong ::: limite-de-connaissance ::: all ::: (?:à la date de ma (?:dernière mise à jour|coupure)|bien que les détails (?:spécifiques )?soient limités|n'est pas largement documenté|en tant que modèle de langage) ::: item 27
+weak ::: proverbe-profond ::: all ::: (?:au cœur de|la vraie question (?:est|n'est pas)|ce qui compte vraiment|au bout du compte|en fin de compte) ::: item 19
+strong ::: echafaudage ::: no-technical ::: (?:voici ce qu'il faut savoir|et c'est là que|allons droit au but|la réponse courte \?) ::: item 20
+strong ::: question-mise-en-scene ::: no-technical ::: (?:^|[.!?]\s+)(?:la vérité|le résultat|le piège|la réponse|le secret) \? ::: item 20
+strong ::: chute-en-une-ligne ::: no-technical ::: \b(?:pensez-y|réfléchissez-y|relisez bien|et ça change tout)\b ::: item 18
+strong ::: importance-gonflee ::: all ::: (?:moment (?:charnière|décisif|clé)|héritage (?:durable|indélébile)|tournant (?:majeur|décisif)|empreinte indélébile|continue de prospérer|défis et perspectives|l'avenir (?:s'annonce|semble) prometteur) ::: item 25; la page de Wikipédia signale la section finale « Héritage »
+strong ::: participe-interpretatif ::: all ::: ,\s*(?:symbolisant|reflétant|évoquant|incarnant|soulignant|mettant en lumière|témoignant de)\b ::: item 24; affirme un sens sans source
+weak ::: copule-evitee ::: no-technical ::: \b(?:sert de|constitue(?:nt)? (?:un|une|le|la)|s'impose(?:nt)? comme|représente(?:nt)? (?:un|une|le|la))\b ::: item 26; « fonctionne comme » n'entre jamais ici
+weak ::: adjectif-de-brochure ::: all ::: \b(?:fascinant[e]?s?|incroyable|révolutionnaire|robuste|transformateur|vibrant[e]?|innovant[e]?|époustouflant[e]?|incontournable|crucial[e]?)\b ::: item 10
+weak ::: nom-de-brochure ::: all ::: \b(?:voyage|écosystème|paradigme|univers de|essence de|pilier(?:s)?|catalyseur|panorama|tapisserie|symphonie de)\b ::: item 10; le terme technique reste
+weak ::: connecteur-de-redaction ::: no-technical ::: \b(?:de plus|en outre|par ailleurs|d'autre part|par conséquent|dans ce contexte|ainsi), ::: item 3
+weak ::: lien-vague ::: all ::: \b(?:lié[e]?s? à|associé[e]?s? à|le lien entre|la relation entre|en dialogue avec|résonne avec)\b ::: item 23
+weak ::: homme-de-paille ::: all ::: \b(?:beaucoup (?:pensent|croient|disent)|on pourrait penser que|certains (?:pensent|diront)|on a tendance à croire)\b ::: item 21
+weak ::: langue-de-bois ::: all ::: \b(?:dans une démarche de|au service de l'excellence|un enjeu majeur|à la croisée des chemins|riche patrimoine)\b ::: item 10; la page de Wikipédia parle de « langue de bois »
+weak ::: reserve-corrective ::: all ::: \bdoi(?:t|vent) être (?:compris|traité|lu|vu)e?s? comme [^.!?]{1,80}?\bet non (?:comme)?\b|\bles (?:informations|sources|données) disponibles ne permettent pas\b|\bne doit pas être confondu[e]? avec\b ::: motif de 2026 ; la réserve qui apporte un fait reste

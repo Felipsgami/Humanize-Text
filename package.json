@@ -1,0 +1,11 @@
+{
+  "name": "humanize-text",
+  "private": true,
+  "description": "Remove the AI tone from text in English, Portuguese, Spanish, French and German without changing what it says.",
+  "license": "MIT",
+  "repository": "github:Felipsgami/Humanize-Text",
+  "keywords": ["pi-package", "agent-skill", "writing"],
+  "pi": {
+    "skills": ["./"]
+  }
+}

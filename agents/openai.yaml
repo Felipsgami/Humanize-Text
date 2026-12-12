@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize Text"
+  short_description: "Make AI-written text read human, in five languages, without changing its facts"
+  default_prompt: "Use $humanize-text to rewrite this text without changing its facts: "

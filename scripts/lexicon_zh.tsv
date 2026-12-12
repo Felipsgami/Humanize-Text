@@ -1,0 +1,33 @@
+# CHINESE AI-SLOP LEXICON (Simplified and Traditional) · read by scan.py · subtitle-counted
+# Sources: zh.wikipedia "Wikipedia:AI生成文的特徵" (read 2026-12-05), the English guide, and the 28-item list in
+# ../references/blacklist-en.md ("item N"). Notes: ../references/languages-provisional.md
+# FORMAT: tier ::: id ::: applies ::: regex ::: note   (same as lexicon_en.tsv). No \b: Chinese has no word spaces.
+# STATUS: counted 2026-12-06 in 2.5 M words of film and TV subtitles (OpenSubtitles 2018 via OPUS; per-rule
+# figures in ../assets/calibration.json). Second-order rules are strong only where they stay under 5 per million
+# in that dialogue; the rest stay weak. Subtitles are speech, not prose: a native editor's read is still the
+# missing check (see ../references/languages-provisional.md).
+# Chinese specifics: "——" is the standard dash and is counted once; "不仅……而且" is ordinary syntax; mixed
+# Simplified/Traditional characters and mixed full/half-width commas are flagged by the meter, not here.
+
+# ── FIRST ORDER (editorial) ─────────────────────────────────────────────────────────────────────
+strong ::: era-frame ::: all ::: (?:在(?:当今|當今|如今|这个|這個)(?:快速|飞速|飛速|日新月异|日新月異)?(?:发展|發展|变化|變化)?的?(?:时代|時代|社会|社會|世界)(?:中|里|裡|，)|随着(?:科技|社会|时代)的(?:不断)?(?:发展|进步)|隨著(?:科技|社會|時代)的(?:不斷)?(?:發展|進步)|自古以[来來]|纵观历史|縱觀歷史) ::: item 1
+strong ::: immersion-verb ::: all ::: (?:让我们(?:一起)?(?:深入|走进|探索)|讓我們(?:一起)?(?:深入|走進|探索)) ::: item 2
+strong ::: clerk-hedging ::: no-technical ::: (?:值得(?:注意|一提|强调|強調)的是|不可否[认認]|毋庸置疑) ::: item 9; zh guide
+strong ::: anonymous-authority ::: all ::: (?:(?:研究|调查|調查)(?:表明|显示|顯示)|(?:专家|專家)(?:认为|認為|指出)|(?:业内|業內)人士(?:认为|認為|指出)|有(?:研究|观点|觀點)(?:认为|認為)|(?:行业|行業)(?:报告|報告)(?:显示|顯示|指出)) ::: item 13
+strong ::: closing-gerund ::: all ::: (?:开启了?(?:新的)?(?:篇章|可能)|開啟了?(?:新的)?(?:篇章|可能)|塑造(?:着|著)?未[来來]|引[领領](?:着|著)?未[来來]) ::: item 15
+strong ::: recap ::: all ::: (?:总而言之|總而言之|综上所述|綜上所述|由此可[见見]) ::: item 16
+strong ::: social-cta ::: all ::: (?:点赞|點讚|点个赞|點個讚|一键三连|一鍵三連|欢迎在评论区|歡迎在評論區|转发给|轉發給) ::: item 17
+strong ::: fabricated-empathy ::: all ::: (?:你并不孤单|你並不孤單|请善待自己|請善待自己) ::: item 12
+strong ::: not-x-but-y ::: all ::: (?:(?:这|這)不是[^。！？；]{1,30}[，,]而是|(?:不仅仅|不僅僅|不只|不单|不單)是[^。！？；]{1,30}[，,](?:更|而)是|与其说[^。！？；]{1,30}[，,]不如说|與其說[^。！？；]{1,30}[，,]不如說) ::: item 5; zh guide "這不是……而是……"
+strong ::: knowledge-disclaimer ::: all ::: (?:作为(?:一个)?(?:人工智能|AI|大型?语言模型|语言模型)|作為(?:一個)?(?:人工智慧|人工智能|AI|大型?語言模型|語言模型)|截至我的(?:最后|最後)?(?:一次)?(?:训练|訓練|知识|知識)(?:更新|截止)|我(?:无法|無法|不能)提供(?:医疗|醫療|法律|财务|財務)(?:建议|建議)|在(?:提供的|现有|現有|可用的)(?:资料|資料|来源|來源|搜索结果|搜尋結果)中|(?:具体|具體)(?:细节|細節)(?:有限|较少|較少)) ::: item 27
+
+# ── SECOND ORDER (counted in subtitles) ───────────────────────────────────────────────────────────
+weak ::: about-the-document ::: no-technical ::: (?:本文将(?:深入)?(?:探讨|探索|介绍|分析)|本文將(?:深入)?(?:探討|探索|介紹|分析)) ::: item 28
+weak ::: chatbot ::: all ::: (?:希望(?:这|這)(?:对你|對你|对您|對您)有(?:帮助|幫助)|你[说說]得[对對]|您[说說]得[对對]|当然可以[！!]|當然可以[！!]|(?:这|這)是一[个個]很好的(?:问题|問題|观察|觀察)|你希望我|需要我(?:为你|為你|帮你|幫你)) ::: item 27; zh guide
+weak ::: inflated-significance ::: all ::: (?:(?:发挥|發揮|扮演)(?:着|著)?(?:重要|关键|關鍵|至关重要|至關重要|举足轻重|舉足輕重)的?(?:作用|角色)|具有(?:深远|深遠|里程碑|划时代|劃時代)(?:的)?(?:意义|意義|影响|影響)|分水[岭嶺]|留下了?(?:深刻|不可磨灭|不可磨滅)的(?:印记|印記|烙印)|(?:彰显|彰顯|凸显|凸顯)(?:了|其)?(?:重要性|价值|價值)|尽管面临|儘管面臨|面[临臨](?:诸多|諸多|众多|眾多)挑[战戰]) ::: item 25
+strong ::: interpretive-clause ::: no-technical ::: [，,](?:象征着|象徵著|体现了|體現了|彰显了|彰顯了|凸显了|凸顯了|折射出) ::: item 24
+weak ::: brochure-word ::: all ::: (?:璀璨|瑰宝|瑰寶|绚丽多彩|絢麗多彩|独特魅力|獨特魅力|丰富多彩|豐富多彩|深度融合|赋能|賦能|画卷|畫卷) ::: item 10
+weak ::: essay-connector ::: no-technical ::: (?:^|[。！？]\s*)(?:此外|另外|与此同时|與此同時|然而|同时|同時)[，,] ::: item 3
+weak ::: vague-connection ::: all ::: (?:密切相[关關]|息息相[关關]|[产產]生共鸣|產生共鳴) ::: item 23
+weak ::: corrective-framing ::: all ::: (?:但(?:这|這)并不意味着|但這並不意味著|(?:仍|仍然)(?:须|需|須)(?:谨慎|謹慎)解[读讀]|不[应應](?:与|和|與)[^。]{1,20}混淆) ::: item 9; zh guide, often Claude
+strong ::: online-presence ::: all ::: (?:社交媒体|社群媒體|社交媒體)上(?:保持|拥有|擁有)(?:着|著)?(?:活跃|活躍|积极|積極)的?(?:存在|影响力|影響力) ::: item 25

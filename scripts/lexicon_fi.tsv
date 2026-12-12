@@ -1,0 +1,33 @@
+# FINNISH AI-SLOP LEXICON · read by scan.py · subtitle-counted
+# Sources: fi.wikipedia "Wikipedia:Merkkejä tekoälyn kirjoittamasta tekstistä" (unfinished, read 2026-12-05), the
+# English guide, and the 28-item list in ../references/blacklist-en.md ("item N"). Notes: ../references/languages-provisional.md
+# FORMAT: tier ::: id ::: applies ::: regex ::: note   (same as lexicon_en.tsv)
+# STATUS: counted 2026-12-06 in 2.5 M words of film and TV subtitles (OpenSubtitles 2018 via OPUS; per-rule
+# figures in ../assets/calibration.json). Second-order rules are strong only where they stay under 5 per million
+# in that dialogue; the rest stay weak. Subtitles are speech, not prose: a native editor's read is still the
+# missing check (see ../references/languages-provisional.md).
+# Finnish specifics: the guide flags English-style capitalised subheadings and source chips glued to a word
+# ("Oulun kaupunki+1", caught by the meter as an artifact); "ei vain…, vaan myös" is ordinary syntax.
+
+# ── FIRST ORDER (editorial) ─────────────────────────────────────────────────────────────────────
+strong ::: era-frame ::: all ::: (?:nykypäivän (?:nopeasti muuttuvassa|digitaalisessa) maailmassa|(?:digitaalisella|tekoälyn|informaation) aikakaudella|ihmiskunnan historian aikana|alati muuttuvassa maailmassa|aikojen alusta asti) ::: item 1
+strong ::: immersion-verb ::: all ::: (?:sukelletaan(?:pa)? |tutustutaan(?:pa)? tarkemmin|lähdetään(?:pä)? tutkimaan|lähdetään matkalle) ::: item 2
+strong ::: clerk-hedging ::: no-technical ::: (?:on tärkeää (?:huomata|muistaa|korostaa|ymmärtää)|on syytä (?:huomata|mainita|korostaa)|on huomionarvoista,? että) ::: item 9
+strong ::: anonymous-authority ::: all ::: (?:tutkimukset (?:osoittavat|näyttävät|todistavat)|asiantuntijat (?:ovat yhtä mieltä|korostavat|arvioivat)|alan raportit (?:osoittavat|kertovat)) ::: item 13
+strong ::: closing-gerund ::: all ::: (?:avaten (?:uusia )?(?:mahdollisuuksia|ovia)|muokaten tulevaisuutta|viitoittaen tietä) ::: item 15
+strong ::: recap ::: all ::: (?:yhteenvetona,|lopuksi voidaan todeta|kuten (?:olemme )?(?:näimme|nähneet),|kaiken kaikkiaan,) ::: item 16
+strong ::: social-cta ::: all ::: (?:tykkää ja tilaa|tilaa kanava|jaa (?:tämä|artikkeli) ystävillesi|kerro kommenteissa) ::: item 17
+strong ::: fabricated-empathy ::: all ::: (?:ette ole yksin|et ole yksin tämän kanssa) ::: item 12
+strong ::: not-x-but-y ::: all ::: (?:(?:se|tämä|kyse) ei ole (?:vain|pelkästään|ainoastaan) [^.;:!?]{2,50}\s[—–-]\s*(?:se|tämä) on|(?:se|tämä|kyse) ei ole [^.;:!?]{2,50}\. (?:se|tämä) on ) ::: item 5
+strong ::: knowledge-disclaimer ::: all ::: (?:tekoälynä,? (?:en|minä)|kielimallina,? (?:en|minä)|viimeisimmän (?:tietoni|koulutukseni|päivitykseni) mukaan|en voi antaa (?:lääketieteellisiä|oikeudellisia|taloudellisia) neuvoja|annetuissa lähteissä|vaikka tarkat tiedot ovat (?:rajallisia|niukkoja)) ::: item 27
+
+# ── SECOND ORDER (counted in subtitles) ───────────────────────────────────────────────────────────
+weak ::: about-the-document ::: no-technical ::: tässä (?:artikkelissa|kirjoituksessa) (?:tarkastelemme|käsittelemme|perehdymme|tutustumme) ::: item 28
+weak ::: chatbot ::: all ::: (?:toivottavasti tästä (?:oli|on) apua|hyvä kysymys!|olet aivan oikeassa|haluatko,? että (?:minä|kirjoitan|teen)) ::: item 27
+weak ::: inflated-significance ::: all ::: (?:(?:keskeinen|ratkaiseva|merkittävä) rooli|(?:toimii|on) (?:osoituksena|muistutuksena|todisteena)|lähtemättömän jäljen|kestävä perintö|käännekohta|korostaa (?:sen )?merkitystä|haasteista huolimatta|tulevaisuuden näkymät|aktiivinen (?:läsnäolo|näkyvyys) sosiaalisessa mediassa) ::: item 25
+strong ::: copula-avoidance ::: no-technical ::: toimii (?:tärkeänä |keskeisenä )?(?:keskuksena|siltana|kulmakivenä|symbolina) ::: item 26
+strong ::: interpretive-clause ::: no-technical ::: ,\s*(?:symboloiden|heijastaen|korostaen|ilmentäen|edistäen)\b ::: item 24
+weak ::: brochure-word ::: all ::: \b(?:kiehtova\w*|uskomaton\w*|vallankumouksellis\w+|innovatiivis\w+|eloisa\w*|ainutlaatuis\w+ (?:kokemu|mahdollisuu)\w*) ::: item 10
+weak ::: essay-connector ::: no-technical ::: (?:^|[.!?]\s+)(?:lisäksi|toisaalta|näin ollen|siten|loppujen lopuksi|ennen kaikkea), ::: item 3
+weak ::: not-only ::: all ::: \bei (?:vain|pelkästään|ainoastaan) [^.;:!?]{2,50},?\s*vaan myös\b ::: item 5; fi guide; ordinary syntax, counts only in clusters
+weak ::: corrective-framing ::: all ::: (?:tulee (?:ymmärtää|käsitellä|nähdä) [^.!?]{1,80}?eikä|ei pidä sekoittaa) ::: item 9

@@ -1,0 +1,3 @@
+"The pleasure molecule" is the popular name for dopamine, and the lab work disagrees with it. In 1997 Wolfram Schultz, Peter Dayan and Read Montague showed in *Science* that dopamine neurons in monkeys stop firing for a reward the animal has learned to expect, fire for one that arrives unannounced, and dip when an expected one fails to come. The signal tracks surprise, not enjoyment.
+
+Kent Berridge and Terry Robinson went further in 1998, reviewing rats whose dopamine had been almost entirely destroyed. They stopped eating on their own, yet still made the facial reactions of liking when sugar was placed in their mouths. Wanting and liking came apart. Whether a phone notification runs on the same circuit is a separate claim, and neither study measures it.

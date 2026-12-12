@@ -1,0 +1,1534 @@
+{
+  "pt": {
+    "files": 3000,
+    "words": 13591889,
+    "channels": 72,
+    "rules": [
+      {
+        "id": "moldura-de-epoca",
+        "tier": "strong",
+        "per_million": 4.49
+      },
+      {
+        "id": "era-da-x",
+        "tier": "weak",
+        "per_million": 0.59
+      },
+      {
+        "id": "verbo-de-imersao",
+        "tier": "strong",
+        "per_million": 3.31
+      },
+      {
+        "id": "hedging-de-funcionario",
+        "tier": "strong",
+        "per_million": 7.28
+      },
+      {
+        "id": "vale-lembrar",
+        "tier": "weak",
+        "per_million": 20.82
+      },
+      {
+        "id": "autoridade-anonima",
+        "tier": "strong",
+        "per_million": 8.02
+      },
+      {
+        "id": "gerundio-de-fecho",
+        "tier": "strong",
+        "per_million": 4.49
+      },
+      {
+        "id": "recapitulacao",
+        "tier": "strong",
+        "per_million": 9.2
+      },
+      {
+        "id": "cta-social",
+        "tier": "strong",
+        "per_million": 37.15
+      },
+      {
+        "id": "empatia-fabricada",
+        "tier": "strong",
+        "per_million": 0.66
+      },
+      {
+        "id": "nao-e-x-e-y",
+        "tier": "strong",
+        "per_million": 12.21
+      },
+      {
+        "id": "chatbot",
+        "tier": "strong",
+        "per_million": 3.24
+      },
+      {
+        "id": "disclaimer-de-conhecimento",
+        "tier": "strong",
+        "per_million": 0.07
+      },
+      {
+        "id": "proverbio-profundo",
+        "tier": "strong",
+        "per_million": 2.65
+      },
+      {
+        "id": "andaime",
+        "tier": "strong",
+        "per_million": 1.55
+      },
+      {
+        "id": "significancia-inflada",
+        "tier": "strong",
+        "per_million": 3.46
+      },
+      {
+        "id": "gerundio-interpretativo",
+        "tier": "strong",
+        "per_million": 0.44
+      },
+      {
+        "id": "gerundio-enfeite",
+        "tier": "strong",
+        "per_million": 2.13
+      },
+      {
+        "id": "sublinha",
+        "tier": "strong",
+        "per_million": 0.07
+      },
+      {
+        "id": "copula-decorativa",
+        "tier": "strong",
+        "per_million": 0.59
+      },
+      {
+        "id": "adjetivo-de-folheto",
+        "tier": "weak",
+        "per_million": 239.63
+      },
+      {
+        "id": "substantivo-de-folheto",
+        "tier": "weak",
+        "per_million": 151.34
+      },
+      {
+        "id": "registro-elevado-decorativo",
+        "tier": "weak",
+        "per_million": 34.65
+      },
+      {
+        "id": "verbo-de-elevacao",
+        "tier": "weak",
+        "per_million": 27.66
+      },
+      {
+        "id": "copula-evitada",
+        "tier": "weak",
+        "per_million": 44.88
+      },
+      {
+        "id": "conector-de-redacao",
+        "tier": "weak",
+        "per_million": 28.4
+      },
+      {
+        "id": "conexao-vaga",
+        "tier": "weak",
+        "per_million": 125.44
+      },
+      {
+        "id": "espantalho",
+        "tier": "weak",
+        "per_million": 14.64
+      },
+      {
+        "id": "passiva-sem-dono",
+        "tier": "weak",
+        "per_million": 8.17
+      },
+      {
+        "id": "andaime-leve",
+        "tier": "weak",
+        "per_million": 40.91
+      },
+      {
+        "id": "versao-anterior",
+        "tier": "weak",
+        "per_million": 10.74
+      },
+      {
+        "id": "enfeite-sem-evidencia",
+        "tier": "watch",
+        "per_million": 2.5
+      },
+      {
+        "id": "fecho-uma-linha",
+        "tier": "strong",
+        "per_million": 1.47
+      },
+      {
+        "id": "pergunta-encenada",
+        "tier": "strong",
+        "per_million": 0.29
+      },
+      {
+        "id": "qualificadores-empilhados",
+        "tier": "weak",
+        "per_million": 4.71
+      },
+      {
+        "id": "sobre-o-documento",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "ressalva-corretiva",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ],
+    "source": "transcripts of 72 YouTube channels, people talking; unreadable transcripts excluded",
+    "added_2026_12_05": {
+      "files": 3000,
+      "words": 13157896,
+      "seed": 7,
+      "source": "same channels; rules drawn from Wikipedia's guides to AI writing in ten languages",
+      "rules": [
+        {
+          "id": "presenca-online",
+          "tier": "strong",
+          "per_million": 0.0
+        },
+        {
+          "id": "registro-identifica",
+          "tier": "strong",
+          "per_million": 0.0
+        },
+        {
+          "id": "formula-desafios",
+          "tier": "strong",
+          "per_million": 0.38
+        },
+        {
+          "id": "moldura-de-legado",
+          "tier": "strong",
+          "per_million": 0.46
+        },
+        {
+          "id": "papel-e-raiz",
+          "tier": "weak",
+          "per_million": 5.1
+        },
+        {
+          "id": "cobertura-inflada",
+          "tier": "weak",
+          "per_million": 0.23
+        },
+        {
+          "id": "moldou-debates",
+          "tier": "weak",
+          "per_million": 0.08
+        },
+        {
+          "id": "lacuna-preenchida",
+          "tier": "weak",
+          "per_million": 0.0
+        },
+        {
+          "id": "garantia-de-processo",
+          "tier": "weak",
+          "per_million": 0.0
+        },
+        {
+          "id": "gerundio-garantindo",
+          "tier": "weak",
+          "per_million": 0.46
+        },
+        {
+          "id": "vocabulario-2024",
+          "tier": "weak",
+          "per_million": 0.0
+        }
+      ]
+    }
+  },
+  "en": {
+    "files": 3000,
+    "words": 11002795,
+    "channels": 32,
+    "rules": [
+      {
+        "id": "era-frame",
+        "tier": "strong",
+        "per_million": 12.63
+      },
+      {
+        "id": "age-of-x",
+        "tier": "weak",
+        "per_million": 0.36
+      },
+      {
+        "id": "immersion-verb",
+        "tier": "strong",
+        "per_million": 30.36
+      },
+      {
+        "id": "clerk-hedging",
+        "tier": "strong",
+        "per_million": 17.27
+      },
+      {
+        "id": "anonymous-authority",
+        "tier": "strong",
+        "per_million": 12.45
+      },
+      {
+        "id": "closing-gerund",
+        "tier": "strong",
+        "per_million": 0.27
+      },
+      {
+        "id": "recap",
+        "tier": "strong",
+        "per_million": 7.45
+      },
+      {
+        "id": "social-cta",
+        "tier": "strong",
+        "per_million": 40.99
+      },
+      {
+        "id": "fabricated-empathy",
+        "tier": "strong",
+        "per_million": 3.09
+      },
+      {
+        "id": "not-x-but-y",
+        "tier": "strong",
+        "per_million": 10.63
+      },
+      {
+        "id": "chatbot",
+        "tier": "strong",
+        "per_million": 3.0
+      },
+      {
+        "id": "chatbot-spoken",
+        "tier": "weak",
+        "per_million": 10.54
+      },
+      {
+        "id": "knowledge-disclaimer",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "deep-proverb",
+        "tier": "strong",
+        "per_million": 0.91
+      },
+      {
+        "id": "deep-proverb-spoken",
+        "tier": "weak",
+        "per_million": 36.17
+      },
+      {
+        "id": "scaffolding",
+        "tier": "strong",
+        "per_million": 0.64
+      },
+      {
+        "id": "scaffolding-spoken",
+        "tier": "weak",
+        "per_million": 16.09
+      },
+      {
+        "id": "inflated-significance",
+        "tier": "strong",
+        "per_million": 2.73
+      },
+      {
+        "id": "inflated-spoken",
+        "tier": "weak",
+        "per_million": 6.27
+      },
+      {
+        "id": "interpretive-gerund",
+        "tier": "strong",
+        "per_million": 1.0
+      },
+      {
+        "id": "ornamental-gerund",
+        "tier": "strong",
+        "per_million": 0.91
+      },
+      {
+        "id": "underscores",
+        "tier": "strong",
+        "per_million": 0.91
+      },
+      {
+        "id": "copula-avoidance",
+        "tier": "strong",
+        "per_million": 1.64
+      },
+      {
+        "id": "brochure-adjective",
+        "tier": "weak",
+        "per_million": 268.39
+      },
+      {
+        "id": "brochure-noun",
+        "tier": "weak",
+        "per_million": 247.39
+      },
+      {
+        "id": "elevated-register",
+        "tier": "weak",
+        "per_million": 61.26
+      },
+      {
+        "id": "elevation-verb",
+        "tier": "weak",
+        "per_million": 65.35
+      },
+      {
+        "id": "avoided-copula",
+        "tier": "weak",
+        "per_million": 55.8
+      },
+      {
+        "id": "essay-connector",
+        "tier": "weak",
+        "per_million": 20.36
+      },
+      {
+        "id": "vague-connection",
+        "tier": "weak",
+        "per_million": 130.88
+      },
+      {
+        "id": "strawman",
+        "tier": "weak",
+        "per_million": 6.18
+      },
+      {
+        "id": "ownerless-passive",
+        "tier": "weak",
+        "per_million": 12.45
+      },
+      {
+        "id": "light-scaffolding",
+        "tier": "weak",
+        "per_million": 32.08
+      },
+      {
+        "id": "previous-version",
+        "tier": "weak",
+        "per_million": 2.54
+      },
+      {
+        "id": "ornament-no-evidence",
+        "tier": "watch",
+        "per_million": 9.0
+      },
+      {
+        "id": "one-line-closer",
+        "tier": "strong",
+        "per_million": 1.45
+      },
+      {
+        "id": "staged-question",
+        "tier": "strong",
+        "per_million": 0.09
+      },
+      {
+        "id": "stacked-qualifiers",
+        "tier": "weak",
+        "per_million": 15.54
+      },
+      {
+        "id": "about-the-document",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "corrective-framing",
+        "tier": "weak",
+        "per_million": 0.18
+      }
+    ],
+    "source": "transcripts of 32 YouTube channels, people talking; unreadable transcripts excluded",
+    "added_2026_12_05": {
+      "files": 3000,
+      "words": 10918682,
+      "seed": 7,
+      "source": "same channels; rules drawn from Wikipedia's guides to AI writing in ten languages",
+      "rules": [
+        {
+          "id": "online-presence",
+          "tier": "strong",
+          "per_million": 0.0
+        },
+        {
+          "id": "record-identifies",
+          "tier": "strong",
+          "per_million": 0.0
+        },
+        {
+          "id": "challenges-formula",
+          "tier": "strong",
+          "per_million": 0.64
+        },
+        {
+          "id": "legacy-framing",
+          "tier": "strong",
+          "per_million": 2.0
+        },
+        {
+          "id": "role-and-roots",
+          "tier": "weak",
+          "per_million": 7.06
+        },
+        {
+          "id": "coverage-padding",
+          "tier": "weak",
+          "per_million": 0.27
+        },
+        {
+          "id": "shaped-discussions",
+          "tier": "weak",
+          "per_million": 0.0
+        },
+        {
+          "id": "source-gap",
+          "tier": "weak",
+          "per_million": 0.0
+        },
+        {
+          "id": "process-assurance",
+          "tier": "weak",
+          "per_million": 0.0
+        },
+        {
+          "id": "vocabulary-2024",
+          "tier": "weak",
+          "per_million": 55.87
+        },
+        {
+          "id": "quietly-verb",
+          "tier": "weak",
+          "per_million": 0.27
+        }
+      ]
+    }
+  },
+  "es": {
+    "files": 500,
+    "words": 2500001,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "marco-de-epoca",
+        "tier": "strong",
+        "per_million": 2.8
+      },
+      {
+        "id": "verbo-de-inmersion",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "muletilla-de-funcionario",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "autoridad-anonima",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "gerundio-de-cierre",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "recapitulacion",
+        "tier": "strong",
+        "per_million": 4.4
+      },
+      {
+        "id": "cta-social",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "empatia-fabricada",
+        "tier": "strong",
+        "per_million": 4.8
+      },
+      {
+        "id": "no-es-x-es-y",
+        "tier": "strong",
+        "per_million": 66.8
+      },
+      {
+        "id": "chatbot",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "limite-de-conocimiento",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "proverbio-profundo",
+        "tier": "strong",
+        "per_million": 3.2
+      },
+      {
+        "id": "andamio",
+        "tier": "strong",
+        "per_million": 2.8
+      },
+      {
+        "id": "pregunta-escenificada",
+        "tier": "strong",
+        "per_million": 4.0
+      },
+      {
+        "id": "cierre-de-una-linea",
+        "tier": "weak",
+        "per_million": 24.8
+      },
+      {
+        "id": "significancia-inflada",
+        "tier": "strong",
+        "per_million": 2.0
+      },
+      {
+        "id": "gerundio-interpretativo",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "copula-evitada",
+        "tier": "weak",
+        "per_million": 14.0
+      },
+      {
+        "id": "adjetivo-de-folleto",
+        "tier": "weak",
+        "per_million": 212.8
+      },
+      {
+        "id": "sustantivo-de-folleto",
+        "tier": "weak",
+        "per_million": 184.0
+      },
+      {
+        "id": "conector-de-redaccion",
+        "tier": "weak",
+        "per_million": 113.2
+      },
+      {
+        "id": "conexion-vaga",
+        "tier": "weak",
+        "per_million": 6.4
+      },
+      {
+        "id": "hombre-de-paja",
+        "tier": "weak",
+        "per_million": 4.0
+      },
+      {
+        "id": "salvedad-correctiva",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ]
+  },
+  "fr": {
+    "files": 500,
+    "words": 2500003,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "cadre-d-epoque",
+        "tier": "strong",
+        "per_million": 3.6
+      },
+      {
+        "id": "verbe-d-immersion",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "precaution-de-fonctionnaire",
+        "tier": "strong",
+        "per_million": 1.6
+      },
+      {
+        "id": "autorite-anonyme",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "gerondif-de-cloture",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "recapitulation",
+        "tier": "strong",
+        "per_million": 1.6
+      },
+      {
+        "id": "cta-social",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "empathie-fabriquee",
+        "tier": "strong",
+        "per_million": 3.6
+      },
+      {
+        "id": "ce-nest-pas-x",
+        "tier": "strong",
+        "per_million": 17.2
+      },
+      {
+        "id": "chatbot",
+        "tier": "strong",
+        "per_million": 1.6
+      },
+      {
+        "id": "limite-de-connaissance",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "proverbe-profond",
+        "tier": "weak",
+        "per_million": 12.4
+      },
+      {
+        "id": "echafaudage",
+        "tier": "strong",
+        "per_million": 3.6
+      },
+      {
+        "id": "question-mise-en-scene",
+        "tier": "strong",
+        "per_million": 1.2
+      },
+      {
+        "id": "chute-en-une-ligne",
+        "tier": "strong",
+        "per_million": 4.8
+      },
+      {
+        "id": "importance-gonflee",
+        "tier": "strong",
+        "per_million": 2.0
+      },
+      {
+        "id": "participe-interpretatif",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "copule-evitee",
+        "tier": "weak",
+        "per_million": 19.6
+      },
+      {
+        "id": "adjectif-de-brochure",
+        "tier": "weak",
+        "per_million": 147.2
+      },
+      {
+        "id": "nom-de-brochure",
+        "tier": "weak",
+        "per_million": 135.2
+      },
+      {
+        "id": "connecteur-de-redaction",
+        "tier": "weak",
+        "per_million": 53.2
+      },
+      {
+        "id": "lien-vague",
+        "tier": "weak",
+        "per_million": 21.6
+      },
+      {
+        "id": "homme-de-paille",
+        "tier": "weak",
+        "per_million": 2.8
+      },
+      {
+        "id": "langue-de-bois",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "reserve-corrective",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ]
+  },
+  "de": {
+    "files": 500,
+    "words": 2500000,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "epochenrahmen",
+        "tier": "strong",
+        "per_million": 2.8
+      },
+      {
+        "id": "eintauch-verb",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "redaktioneller-kommentar",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "vage-autoritaet",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "schluss-gerundium",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "zusammenfassung",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "social-cta",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "falsche-empathie",
+        "tier": "strong",
+        "per_million": 3.2
+      },
+      {
+        "id": "nicht-nur-sondern",
+        "tier": "strong",
+        "per_million": 22.4
+      },
+      {
+        "id": "chatbot",
+        "tier": "strong",
+        "per_million": 4.4
+      },
+      {
+        "id": "brief-formel",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "wissensgrenze",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "tiefes-sprichwort",
+        "tier": "strong",
+        "per_million": 1.2
+      },
+      {
+        "id": "geruest",
+        "tier": "strong",
+        "per_million": 1.2
+      },
+      {
+        "id": "inszenierte-frage",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "einzeiler-schluss",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "aufgeblasene-bedeutung",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "partizip-analyse",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "werbesprache",
+        "tier": "weak",
+        "per_million": 2.4
+      },
+      {
+        "id": "prospekt-adjektiv",
+        "tier": "weak",
+        "per_million": 32.8
+      },
+      {
+        "id": "bestimmte-konjunktion",
+        "tier": "weak",
+        "per_million": 11.6
+      },
+      {
+        "id": "vage-verbindung",
+        "tier": "weak",
+        "per_million": 5.6
+      },
+      {
+        "id": "falsche-erweiterung",
+        "tier": "weak",
+        "per_million": 5.2
+      },
+      {
+        "id": "kopula-vermieden",
+        "tier": "weak",
+        "per_million": 1.6
+      },
+      {
+        "id": "korrektiver-vorbehalt",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ]
+  },
+  "ru": {
+    "files": 500,
+    "words": 2501659,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "era-frame",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "immersion-verb",
+        "tier": "strong",
+        "per_million": 1.6
+      },
+      {
+        "id": "clerk-hedging",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "anonymous-authority",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "closing-gerund",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "recap",
+        "tier": "strong",
+        "per_million": 1.2
+      },
+      {
+        "id": "social-cta",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "fabricated-empathy",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "not-x-but-y",
+        "tier": "strong",
+        "per_million": 3.6
+      },
+      {
+        "id": "knowledge-disclaimer",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "about-the-document",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "chatbot",
+        "tier": "weak",
+        "per_million": 27.98
+      },
+      {
+        "id": "inflated-significance",
+        "tier": "weak",
+        "per_million": 0.8
+      },
+      {
+        "id": "copula-avoidance",
+        "tier": "weak",
+        "per_million": 2.0
+      },
+      {
+        "id": "interpretive-participle",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "brochure-word",
+        "tier": "weak",
+        "per_million": 134.71
+      },
+      {
+        "id": "essay-connector",
+        "tier": "weak",
+        "per_million": 63.56
+      },
+      {
+        "id": "not-only",
+        "tier": "weak",
+        "per_million": 18.39
+      },
+      {
+        "id": "vague-connection",
+        "tier": "weak",
+        "per_million": 0.4
+      },
+      {
+        "id": "strawman",
+        "tier": "weak",
+        "per_million": 1.6
+      },
+      {
+        "id": "corrective-framing",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ]
+  },
+  "zh": {
+    "files": 500,
+    "words": 2505559,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "era-frame",
+        "tier": "strong",
+        "per_million": 2.0
+      },
+      {
+        "id": "immersion-verb",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "clerk-hedging",
+        "tier": "strong",
+        "per_million": 2.0
+      },
+      {
+        "id": "anonymous-authority",
+        "tier": "strong",
+        "per_million": 2.0
+      },
+      {
+        "id": "closing-gerund",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "recap",
+        "tier": "strong",
+        "per_million": 4.79
+      },
+      {
+        "id": "social-cta",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "fabricated-empathy",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "not-x-but-y",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "knowledge-disclaimer",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "about-the-document",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "chatbot",
+        "tier": "weak",
+        "per_million": 37.52
+      },
+      {
+        "id": "inflated-significance",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "interpretive-clause",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "brochure-word",
+        "tier": "weak",
+        "per_million": 2.39
+      },
+      {
+        "id": "essay-connector",
+        "tier": "weak",
+        "per_million": 2.79
+      },
+      {
+        "id": "vague-connection",
+        "tier": "weak",
+        "per_million": 1.6
+      },
+      {
+        "id": "corrective-framing",
+        "tier": "weak",
+        "per_million": 0.4
+      },
+      {
+        "id": "online-presence",
+        "tier": "strong",
+        "per_million": 0.0
+      }
+    ],
+    "word_count": "Han characters / 1.5 and Thai letters / 4.5, as scan.py counts them"
+  },
+  "he": {
+    "files": 500,
+    "words": 2501540,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "era-frame",
+        "tier": "strong",
+        "per_million": 2.0
+      },
+      {
+        "id": "immersion-verb",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "clerk-hedging",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "anonymous-authority",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "recap",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "social-cta",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "fabricated-empathy",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "not-x-but-y",
+        "tier": "strong",
+        "per_million": 2.8
+      },
+      {
+        "id": "knowledge-disclaimer",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "about-the-document",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "chatbot",
+        "tier": "strong",
+        "per_million": 4.0
+      },
+      {
+        "id": "inflated-significance",
+        "tier": "weak",
+        "per_million": 0.4
+      },
+      {
+        "id": "copula-avoidance",
+        "tier": "strong",
+        "per_million": 2.0
+      },
+      {
+        "id": "interpretive-clause",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "brochure-word",
+        "tier": "weak",
+        "per_million": 71.56
+      },
+      {
+        "id": "essay-connector",
+        "tier": "weak",
+        "per_million": 22.79
+      },
+      {
+        "id": "not-only",
+        "tier": "weak",
+        "per_million": 9.99
+      },
+      {
+        "id": "corrective-framing",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "as-of-date",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ]
+  },
+  "fi": {
+    "files": 500,
+    "words": 2501078,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "era-frame",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "immersion-verb",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "clerk-hedging",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "anonymous-authority",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "closing-gerund",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "recap",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "social-cta",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "fabricated-empathy",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "not-x-but-y",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "knowledge-disclaimer",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "about-the-document",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "chatbot",
+        "tier": "weak",
+        "per_million": 8.4
+      },
+      {
+        "id": "inflated-significance",
+        "tier": "weak",
+        "per_million": 2.4
+      },
+      {
+        "id": "copula-avoidance",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "interpretive-clause",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "brochure-word",
+        "tier": "weak",
+        "per_million": 252.69
+      },
+      {
+        "id": "essay-connector",
+        "tier": "weak",
+        "per_million": 10.4
+      },
+      {
+        "id": "not-only",
+        "tier": "weak",
+        "per_million": 2.4
+      },
+      {
+        "id": "corrective-framing",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ]
+  },
+  "sr": {
+    "files": 500,
+    "words": 2501713,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "era-frame",
+        "tier": "strong",
+        "per_million": 1.2
+      },
+      {
+        "id": "immersion-verb",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "clerk-hedging",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "anonymous-authority",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "closing-gerund",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "recap",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "social-cta",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "fabricated-empathy",
+        "tier": "strong",
+        "per_million": 1.2
+      },
+      {
+        "id": "not-x-but-y",
+        "tier": "strong",
+        "per_million": 1.6
+      },
+      {
+        "id": "knowledge-disclaimer",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "about-the-document",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "recap-short",
+        "tier": "weak",
+        "per_million": 5.6
+      },
+      {
+        "id": "chatbot",
+        "tier": "strong",
+        "per_million": 0.8
+      },
+      {
+        "id": "inflated-significance",
+        "tier": "weak",
+        "per_million": 4.8
+      },
+      {
+        "id": "copula-avoidance",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "interpretive-clause",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "brochure-word",
+        "tier": "weak",
+        "per_million": 151.5
+      },
+      {
+        "id": "essay-connector",
+        "tier": "weak",
+        "per_million": 165.89
+      },
+      {
+        "id": "not-only",
+        "tier": "weak",
+        "per_million": 0.4
+      },
+      {
+        "id": "vague-connection",
+        "tier": "weak",
+        "per_million": 0.0
+      },
+      {
+        "id": "corrective-framing",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ]
+  },
+  "th": {
+    "files": 500,
+    "words": 2505403,
+    "source": "OpenSubtitles 2018 via OPUS (Lison and Tiedemann, LREC 2016): random sample of 2.5 M words from the first 40 MB of the monolingual file; film and TV dialogue, much of it human translation",
+    "rules": [
+      {
+        "id": "era-frame",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "immersion-verb",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "clerk-hedging",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "anonymous-authority",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "recap",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "social-cta",
+        "tier": "strong",
+        "per_million": 0.4
+      },
+      {
+        "id": "fabricated-empathy",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "not-x-but-y",
+        "tier": "strong",
+        "per_million": 2.39
+      },
+      {
+        "id": "knowledge-disclaimer",
+        "tier": "strong",
+        "per_million": 0.0
+      },
+      {
+        "id": "chatbot",
+        "tier": "weak",
+        "per_million": 3.19
+      },
+      {
+        "id": "inflated-significance",
+        "tier": "weak",
+        "per_million": 3.99
+      },
+      {
+        "id": "brochure-word",
+        "tier": "weak",
+        "per_million": 57.48
+      },
+      {
+        "id": "essay-connector",
+        "tier": "weak",
+        "per_million": 81.42
+      },
+      {
+        "id": "not-only",
+        "tier": "weak",
+        "per_million": 0.8
+      },
+      {
+        "id": "corrective-framing",
+        "tier": "weak",
+        "per_million": 0.0
+      }
+    ],
+    "word_count": "Han characters / 1.5 and Thai letters / 4.5, as scan.py counts them"
+  }
+}
