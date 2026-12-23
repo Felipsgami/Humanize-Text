@@ -1,0 +1,28 @@
+{
+  "name": "humanize-text",
+  "version": "1.3.0",
+  "description": "Remove the AI tone from text in English (US/UK), Portuguese, Spanish, French and German (provisional: Russian, Chinese, Hebrew, Finnish, Serbian, Thai), keeping terms in any script, without paraphrasing and without letting a false claim through.",
+  "author": {
+    "name": "Felipsgami",
+    "url": "https://github.com/Felipsgami"
+  },
+  "homepage": "https://github.com/Felipsgami/Humanize-Text",
+  "repository": "https://github.com/Felipsgami/Humanize-Text",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "prose", "codex", "claude-code", "agent-skills", "portuguese", "spanish", "french", "german", "multilingual"],
+  "skills": "./",
+  "interface": {
+    "displayName": "Humanize Text",
+    "shortDescription": "Rewrite AI-sounding text so it reads human and stays true",
+    "longDescription": "Measures AI tics with a lexicon counted against 47 million words of human language, diagnoses paragraph by paragraph, rebuilds from the list of facts instead of polishing, guards every number, name, date, link and formula, and checks that an analogy did not become a definition. Works in English (US or UK), Brazilian Portuguese, Spanish, French and German (provisional: Russian, Chinese, Hebrew, Finnish, Serbian, Thai), and keeps terms in any script.",
+    "developerName": "Felipsgami",
+    "category": "Writing",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://github.com/Felipsgami/Humanize-Text",
+    "defaultPrompt": [
+      "Humanize this text without changing its facts: ",
+      "Audit this folder for AI tone, without editing: ",
+      "Humaniza este texto sem mudar os fatos: "
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "humanize-text",
+  "owner": {
+    "name": "Felipsgami",
+    "url": "https://github.com/Felipsgami"
+  },
+  "description": "Install Humanize Text as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "humanize-text",
+      "source": "./",
+      "description": "Remove the AI tone from text in English, Portuguese, Spanish, French and German without changing what it says.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "humanize", "prose", "portuguese"]
+    }
+  ]
+}

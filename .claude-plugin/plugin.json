@@ -1,0 +1,14 @@
+{
+  "name": "humanize-text",
+  "description": "Remove the AI tone from text in English (US/UK), Brazilian Portuguese, Spanish, French and German (provisional: Russian, Chinese, Hebrew, Finnish, Serbian, Thai), keeping terms in any script, without paraphrasing and without letting a false claim through: a meter calibrated on human speech, a fact guard, and a status test.",
+  "version": "1.3.0",
+  "author": {
+    "name": "Felipsgami",
+    "url": "https://github.com/Felipsgami"
+  },
+  "homepage": "https://github.com/Felipsgami/Humanize-Text",
+  "repository": "https://github.com/Felipsgami/Humanize-Text",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanize", "prose", "style", "portuguese", "anti-slop"],
+  "skills": ["./"]
+}
