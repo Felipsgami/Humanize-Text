@@ -307,7 +307,8 @@ def main():
     out = {"banner.svg": banner(), "calibration.svg": calibration(), "before-after.svg": before_after(), "scripts.svg": scripts_chart(),
            "languages.svg": languages(), "meter.svg": meter(), "human-prose.svg": human_prose()}
     for name, text in out.items():
-        (HERE / name).write_text(text, encoding="utf-8", newline="\n")
+        with open(HERE / name, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
         print("wrote", name)
 
 
